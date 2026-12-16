@@ -78,9 +78,9 @@
     bar.setAttribute('aria-labelledby', 'consent-title');
     bar.innerHTML =
       '<h2 class="consent__title" id="consent-title">Cookies</h2>' +
-      '<p class="consent__text">I use Google Analytics to see how many people visit this CV and which sections they read. ' +
-      'Without your OK it only counts visits anonymously, without cookies. Accept to allow its cookies, or keep only the essential ones. Nothing is used for advertising. ' +
-      'You can change your mind any time under "Cookie settings" at the bottom of the page.</p>' +
+      '<p class="consent__text">I use Google Analytics to see how many people visit this CV and what they read. ' +
+      'Without your OK it only counts visits anonymously, without cookies. Nothing is used for advertising. ' +
+      'You can change your mind under "Cookie settings" at the bottom of every page.</p>' +
       '<p class="consent__more"><a href="privacy.html">Privacy &amp; cookie statement</a></p>' +
       '<div class="consent__actions">' +
       '<button class="consent__btn" type="button" data-choice="denied">Only essential</button>' +

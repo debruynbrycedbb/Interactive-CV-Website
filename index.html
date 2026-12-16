@@ -1,480 +1,197 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bryce de Bruyn | Creative Business &amp; Marketing</title>
-  <meta name="description" content="Interactive CV of Bryce de Bruyn, Creative Business &amp; Marketing. Bringing together creative thinking, visual storytelling, and an international perspective to build meaningful marketing experiences.">
-  <meta property="og:title" content="Bryce de Bruyn | Creative Business &amp; Marketing">
-  <meta property="og:description" content="Bringing together creative thinking, visual storytelling, and an international perspective to build meaningful marketing experiences.">
-  <meta property="og:image" content="assets/headshot.jpg">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23000'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-weight='700' font-size='26' text-anchor='middle' fill='%23f2f1ee'%3EBdB%3C/text%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=3">
-  <!-- Google Analytics 4 via the Google tag GTM-M8CN4MBB, Consent Mode v2.
-       Always loads with cookies off (anonymous, cookieless pings);
-       "Accept" in the cookie banner (consent.js) turns analytics cookies on. Ad storage stays off. -->
-  <script src="consent.js?v=3"></script>
-  <script>
-    /* Always open at the top of the page: drop any #section left in the address bar
-       and stop the browser restoring an old scroll position. */
-    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
-    if (location.hash) history.replaceState(null, "", location.pathname + location.search);
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bryce de Bruyn | Marketing and social media</title>
+<meta name="description" content="Bryce de Bruyn works in marketing and social media, with AI for digital marketing and content creation. See his journey through eight countries, his experience, websites and photography.">
+<link rel="canonical" href="https://bdbexperience.site/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bdbexperience.site/">
+<meta property="og:title" content="Bryce de Bruyn | Marketing and social media">
+<meta property="og:description" content="Bryce de Bruyn works in marketing and social media, with AI for digital marketing and content creation. See his journey through eight countries, his experience, websites and photography.">
+<meta property="og:image" content="https://bdbexperience.site/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#03203D">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2303203D'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-weight='700' font-size='26' text-anchor='middle' fill='%23fff'%3EBdB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Outfit:wght@300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=21">
+<!-- Google Analytics 4 via the Google tag GTM-M8CN4MBB, Consent Mode v2: cookies stay off until "Accept" (see consent.js) -->
+<script src="consent.js?v=21"></script>
+<noscript><style>.home,.top,.wipe{display:none!important}.pages{display:block!important;margin:0}.page[hidden]{display:block!important}</style></noscript>
 </head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
+<body class="is-home">
 
-  <header class="nav" id="top">
-    <a class="nav__mark" href="#hero" aria-label="Bryce de Bruyn, back to top">BdB</a>
-    <nav class="nav__links" aria-label="Sections">
-      <a href="#journey">Journey</a>
-      <a href="#profile">Profile</a>
-      <a href="#work">Creative Portfolio</a>
-      <a href="#projects">Past Projects</a>
-      <a href="#experience">Experience</a>
-      <a href="#education">Education</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <a class="nav__cv" href="assets/Bryce_de_Bruyn_CV.pdf?v=4" download="Bryce_de_Bruyn_CV.pdf">Download CV</a>
-    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
-      <span></span><span></span>
-    </button>
-  </header>
+<!-- ========== home: the slider ========== -->
+<main class="home" id="home">
+  <h1 class="sr">Bryce de Bruyn, marketing and social media</h1>
+  <ol class="slides" id="slides"></ol>
+  <div class="thumb" id="thumb" aria-hidden="true"><img alt=""><img alt=""></div>
+  <nav class="dots" id="dots" aria-label="Choose a page"></nav>
+</main>
 
-  <div class="mobile-menu" id="mobile-menu" hidden>
-    <a href="#journey">Journey</a>
-    <a href="#profile">Profile</a>
-    <a href="#work">Creative Portfolio</a>
-    <a href="#projects">Past Projects</a>
-    <a href="#experience">Experience</a>
-    <a href="#education">Education</a>
-    <a href="#skills">Skills</a>
-    <a href="#contact">Contact</a>
-    <a href="assets/Bryce_de_Bruyn_CV.pdf?v=4" download="Bryce_de_Bruyn_CV.pdf">Download CV</a>
-  </div>
+<header class="top" id="top"><a href="#/about">Bryce de Bruyn</a><nav aria-label="Main"><a href="#/about">About</a><a href="#/about/contact">Contact</a></nav></header>
+<div class="wipe" id="wipe" aria-hidden="true"><p class="wipe__t"></p></div>
+<div class="pics" id="pics" aria-hidden="true"></div>
+<p class="ghost" id="ghost" aria-hidden="true"></p>
+<button class="down" id="down" type="button" aria-label="Scroll to the content" hidden><svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="28"/><path d="M30 20v20M22 32l8 8 8-8"/></svg></button>
+<header class="bar" id="bar" hidden><a href="#/">&larr; Back home</a><nav aria-label="Page"><a href="#/about">About</a><a href="#/about/contact">Contact</a></nav></header>
+<div class="cover" id="cover" aria-hidden="true"></div>
 
-  <main id="main">
-    <!-- HERO -->
-    <section class="hero" id="hero">
-      <div class="hero__photo">
-        <img src="assets/headshot.jpg" alt="Portrait of Bryce de Bruyn" width="896" height="1200" fetchpriority="high">
-      </div>
-      <div class="hero__text">
-        <p class="hero__role">Creative Business &amp; Marketing</p>
-        <h1 class="hero__name">Bryce<br>de Bruyn</h1>
-        <p class="hero__lede">Bringing together creative thinking, visual storytelling, and an international perspective to build meaningful marketing experiences.</p>
-        <div class="hero__actions">
-          <a class="btn btn--light" href="#journey" data-action="explore">Explore My Journey</a>
-          <a class="btn btn--ghost" href="#work">View My Work</a>
-          <a class="btn btn--ghost" href="assets/Bryce_de_Bruyn_CV.pdf?v=4" download="Bryce_de_Bruyn_CV.pdf">Download CV</a>
-        </div>
-      </div>
-      <a class="hero__scroll" href="#journey" aria-label="Scroll to my journey"><span></span></a>
-    </section>
+<!-- ========== pages ========== -->
+<div class="pages" id="pages">
 
-    <!-- JOURNEY -->
-    <section class="journey" id="journey" aria-labelledby="journey-title">
-      <div class="journey__head">
-        <h2 id="journey-title">My journey</h2>
-        <p>Eight countries, from where I was born in South Africa to my Master's in Barcelona, Spain.</p>
-      </div>
+<article class="page" id="p-about" hidden>
+  <section class="wrap about">
+    <p class="kicker">About me</p>
+    <h2 class="big">I work in marketing and social media, and I have lived in eight countries.</h2>
+    <dl class="facts">
+      <div><dt>Now</dt><dd>Master's in Marketing and Social Media Management (Marketing AI), La Salle BCN</dd></div>
+      <div><dt>Based in</dt><dd>Barcelona, until July 2027</dd></div>
+      <div><dt>Looking for</dt><dd>A marketing or communications internship</dd></div>
+      <div><dt>Languages</dt><dd>English (native), French (intermediate), Spanish (beginner, learning)</dd></div>
+    </dl>
+  </section>
+  <section class="wrap skills">
+    <h2>Skills, and where I used them</h2>
+    <dl>
+      <div><dt>Social media and content</dt><dd>Oikocredit, and <a href="#/tiktok">my own TikTok account</a></dd></div>
+      <div><dt>Market research</dt><dd>Survey and interviews <a href="#/easya">for EasyA</a></dd></div>
+      <div><dt>Communications</dt><dd>ING finance department, <a href="#/experience">Oikocredit reports</a></dd></div>
+      <div><dt>Photo and film</dt><dd>Six years, including a promotional video in Kenya</dd></div>
+      <div><dt>Web design</dt><dd>Two years of projects for others and <a href="#/websites">my own sites</a></dd></div>
+      <div><dt>AI for marketing</dt><dd>My master's in Barcelona, and how I build websites</dd></div>
+    </dl>
+  </section>
+  <section class="contact" id="contact">
+    <h2>Let's talk about an internship.</h2>
+    <ul>
+      <li><a href="mailto:debruynbryce2001@gmail.com">Email me</a></li>
+      <li><a href="https://www.linkedin.com/in/bryce-de-bruyn/" target="_blank" rel="noopener">Connect on LinkedIn</a></li>
+      <li><a href="assets/Bryce_de_Bruyn_CV.pdf" download>Download my CV</a></li>
+    </ul>
+  </section>
+</article>
 
-      <div class="journey__stage">
-        <div class="map" id="map" role="group" aria-label="World map showing the countries Bryce has lived and studied in: South Africa, Ghana, Tanzania, Singapore, France, the Netherlands, England and Spain">
-          <svg id="map-svg"></svg>
-          <p class="map__fallback" hidden>The map could not load. The timeline below lists every stop.</p>
-          <div class="map__zoom" aria-label="Map zoom">
-            <button class="ctl ctl--icon" type="button" id="zoom-in" aria-label="Zoom in">
-              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
-            </button>
-            <button class="ctl ctl--icon" type="button" id="zoom-out" aria-label="Zoom out">
-              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
-            </button>
-            <button class="ctl ctl--icon" type="button" id="zoom-reset" aria-label="Show the whole journey">
-              <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2.5 8h11M8 2.5c-2 2-2 9 0 11M8 2.5c2 2 2 9 0 11" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
-            </button>
-          </div>
-          <p class="map__hint" aria-live="polite"></p>
-        </div>
+<article class="page" id="p-journey" hidden>
+  <section class="wrap">
+    <p class="kicker">My journey</p>
+    <h2 class="big">Eight countries on three continents, from primary school to my master's.</h2>
+  </section>
+  <section class="trip" id="trip">
+    <div class="trip__map"><canvas id="map" aria-hidden="true"></canvas></div>
+    <ol class="trip__stops" id="stops"></ol>
+  </section>
+</article>
 
-        <article class="stop-card" id="stop-card" aria-live="polite">
-          <!-- filled by script.js -->
-        </article>
+<article class="page" id="p-easya" hidden>
+  <section class="wrap">
+    <p class="kicker">About the project</p>
+    <h2 class="big">Giving EasyA's users a community of their own</h2>
+    <div class="brief">
+      <p>EasyA is a Web3 education app with more than a million users. For my bachelor's I had six months to work out how its community could be led by members instead of the EasyA team. I surveyed 66 people, ran two rounds of interviews with 3 Web3 experts and 6 users, and delivered a 13-week roadmap.</p>
+      <dl><div><dt>Role</dt><dd>Research and community strategy</dd></div><div><dt>For</dt><dd>EasyA, bachelor's graduation project</dd></div><div><dt>Date</dt><dd>2025</dd></div></dl>
+    </div>
+  </section>
+  <figure class="wide"><img src="assets/slides/easya.jpg" alt="Home page of the voting website I designed for EasyA" width="1440" height="900" loading="lazy"><figcaption>The voting website. It is a concept prototype and is not affiliated with EasyA.</figcaption></figure>
+  <section class="wrap">
+    <p class="kicker">01</p>
+    <h2>What users told me</h2>
+    <div class="bars">
+      <p style="--v:63%"><b>63%</b><span>felt education platforms don't listen enough</span></p>
+      <p style="--v:54%"><b>54%</b><span>felt platforms lack incentives for building community</span></p>
+    </div>
+  </section>
+  <section class="wrap">
+    <p class="kicker">02</p>
+    <h2>What I designed</h2>
+    <div class="pairs">
+      <div><p>Nowhere to talk except comments on EasyA's social pages</p><p><b>A Discord server</b>Channels per blockchain, founder Q&amp;As, verified experts and a safety channel. Experts warned that Telegram is known for scams, so I chose Discord.</p></div>
+      <div><p>No say in what gets built</p><p><b>A voting website</b>Members spend tokens they already earn to vote on new content and features.</p></div>
+      <div><p>No reason to help others</p><p><b>Roles and rewards</b>Helping people earns roles and tokens, redeemable for exclusive content and expert sessions.</p></div>
+    </div>
+    <a class="go" href="https://debruynbrycedbb.github.io/EasyA-DAO-Re-make/" target="_blank" rel="noopener">Open the voting website</a>
+  </section>
+</article>
 
-        <div class="map__controls">
-          <button class="ctl ctl--play" type="button" id="play">
-            <svg viewBox="0 0 16 16" aria-hidden="true" class="i-play"><path d="M4 2.5v11l9-5.5z"/></svg>
-            <svg viewBox="0 0 16 16" aria-hidden="true" class="i-pause"><path d="M4 2.5h3v11H4zM9 2.5h3v11H9z"/></svg>
-            <span>Explore My Journey</span>
-          </button>
-          <button class="ctl" type="button" id="prev" aria-label="Previous stop">
-            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10.5 3 5.5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
-          </button>
-          <button class="ctl" type="button" id="next" aria-label="Next stop">
-            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m5.5 3 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
-          </button>
-          <label class="ctl ctl--toggle">
-            <input type="checkbox" id="elsewhere">
-            <span>Show projects &amp; studies elsewhere</span>
-          </label>
-        </div>
-      </div>
+<article class="page page--navy" id="p-tiktok" hidden>
+  <section class="wrap tt">
+    <p class="kicker">One year of @bdbmedia</p>
+    <p class="tt__n"><b>103.4K</b> views</p>
+    <svg class="views" id="views" role="img" aria-label="1,034 dots, one for every 100 views. 51 are red for likes, one is white for comments and one is blue for shares."></svg>
+    <p class="tt__note">Each dot is 100 views, from 14 December 2025 to 13 December 2026. I run the account to share my photography.</p>
+    <dl class="tt__s"><div style="--c:var(--red)"><dt>likes</dt><dd>5.1K</dd></div><div style="--c:#fff"><dt>comments</dt><dd>114</dd></div><div style="--c:var(--stone)"><dt>shares</dt><dd>82</dd></div><div><dt>profile views</dt><dd>616</dd></div></dl>
+  </section>
+  <section class="wrap"><h2>The photography behind it</h2></section>
+  <section class="reel" aria-label="Photos" tabindex="0">
+    <figure><img src="assets/photos/market.jpg" alt="Sweets stall at a market in Barcelona" width="619" height="1100" loading="lazy"><figcaption>Market stall, Barcelona</figcaption></figure>
+    <figure><img src="assets/photos/rhino.jpg" alt="A rhino standing on a dirt road" width="619" height="1100" loading="lazy"><figcaption>Rhino on a dirt road</figcaption></figure>
+    <figure><img src="assets/photos/florence.jpg" alt="Florence cathedral at sunset" width="619" height="1100" loading="lazy"><figcaption>Florence at sunset</figcaption></figure>
+    <figure><img src="assets/photos/duck.jpg" alt="A crested duck on green water in Utrecht" width="619" height="1100" loading="lazy"><figcaption>Crested duck, Utrecht</figcaption></figure>
+  </section>
+  <section class="wrap tt__end"><a class="go" href="https://www.tiktok.com/@bdbmedia" target="_blank" rel="noopener">Open @bdbmedia</a></section>
+</article>
 
-      <ol class="timeline" id="timeline" aria-label="Timeline">
-        <!-- filled by script.js -->
-      </ol>
-    </section>
+<article class="page" id="p-websites" hidden>
+  <section class="wrap">
+    <p class="kicker">Web design</p>
+    <h2 class="big">I direct the design and build with AI. Each site gets its own look.</h2>
+  </section>
+  <section class="shots">
+    <a href="https://bdbphotography.site/" target="_blank" rel="noopener"><span><img src="assets/sites/photography-globe.jpg?v=3" alt="" width="1200" height="750" loading="lazy"></span><h3>Photography Globe</h3><p>My photography portfolio on a 3D Earth. Pick a place and fly down to its gallery.</p></a>
+    <a href="https://debruynbrycedbb.github.io/BYD-U9-Demo-Site/" target="_blank" rel="noopener"><span><img src="assets/sites/u9-xtreme.jpg" alt="" width="800" height="500" loading="lazy"></span><h3>U9 Xtreme</h3><p>A 3D car demo you drive by scrolling. Independent design demo, not affiliated with BYD.</p></a>
+    <a href="https://debruynbrycedbb.github.io/Recipe-Site/" target="_blank" rel="noopener"><span><img src="assets/sites/weeknight.jpg" alt="" width="800" height="500" loading="lazy"></span><h3>Weeknight</h3><p>Recipes, a weekly meal plan and a shopping list grouped by aisle.</p></a>
+    <a href="https://debruynbrycedbb.github.io/Infinite-Gallery/" target="_blank" rel="noopener"><span><img src="assets/sites/infinite-gallery.jpg" alt="" width="800" height="500" loading="lazy"></span><h3>Infinite Gallery</h3><p>A wall of my photos that never ends, in any direction.</p></a>
+    <a href="https://debruynbrycedbb.github.io/Moon-Racer/" target="_blank" rel="noopener"><span><img src="assets/sites/moon-racer.jpg" alt="" width="800" height="500" loading="lazy"></span><h3>Moon Racer</h3><p>A driving game on a floating circuit above the Moon.</p></a>
+  </section>
+  <section class="wrap shots__end"><a class="go" href="https://debruynbrycedbb.github.io/BDB-Public-Hub/" target="_blank" rel="noopener">See more sites in my public hub</a></section>
+</article>
 
-    <!-- PROFILE -->
-    <section class="section section--paper" id="profile" aria-labelledby="profile-title">
-      <div class="wrap profile">
-        <h2 id="profile-title">Profile</h2>
-        <p class="profile__text">A globally-minded Creative Business graduate (Hogeschool Utrecht) with a lifelong passion for cross-cultural communication and visual media. Having grown up and studied across Africa, Asia and Europe, I bring a rare international perspective to marketing and brand strategy. I am seeking a marketing or communications internship where I can contribute fresh creative thinking and a deep understanding of global audiences.</p>
-      </div>
-    </section>
+<article class="page" id="p-experience" hidden>
+  <section class="wrap">
+    <p class="kicker">Where I've worked</p>
+    <div class="jobs">
+      <article><p class="jobs__d">2024<span>Netherlands</span></p><h2><img src="assets/logos/ing.jpg" alt="ING" width="950" height="245" loading="lazy"></h2><div><h3>Communications Intern, Financial Department</h3><p>Reorganised access to SharePoint, shared communication changes with employees, and managed communication between departments.</p></div></article>
+      <article><p class="jobs__d">2022 to 2023<span>Netherlands</span></p><h2><img class="wide-logo" src="assets/logos/oikocredit.png" alt="Oikocredit" width="800" height="160" loading="lazy"></h2><div><h3>Communications and Social Media Intern</h3><p>Edited, formatted and published the quarterly and financial reports, managed social media, and handled day-to-day marketing and communications.</p></div></article>
+      <article class="now"><p class="jobs__d">Ongoing<span>Wherever I am</span></p><h2>Freelance</h2><div><h3>Photographer, videographer and web designer</h3><p>A promotional video for a boat charter company in Kenya, with drone and underwater footage. A promotional video with ISP School. Web design projects for others.</p></div></article>
+    </div>
+    <a class="go" href="assets/Bryce_de_Bruyn_CV.pdf" download>Download my CV</a>
+  </section>
+</article>
 
-    <!-- CREATIVE PORTFOLIO -->
-    <section class="section section--dark" id="work" aria-labelledby="work-title">
-      <div class="wrap">
-        <div class="section__head">
-          <h2 id="work-title">Creative Portfolio</h2>
-          <p>Photography &amp; Film. Filming and photographing for 6+ years</p>
-        </div>
+<article class="page" id="p-volunteering" hidden>
+  <section class="vol">
+    <article><p>Tanzania</p><h2>Charcoal Eradication Project</h2><p>Led fundraising and a deforestation exhibition, and sponsored LPG equipment for rural households.</p></article>
+    <article><p>Thailand</p><h2>Elephant Rehabilitation</h2><p>Worked with local communities to raise awareness and care for at-risk elephants.</p></article>
+    <article><p>Borneo</p><h2>Reforestation Project</h2><p>Contributed to large-scale reforestation on the island.</p></article>
+    <article><p>Namibia</p><h2>Sustainability Project</h2><p>Collected funds, expanded a library, built a playground, and taught English and maths.</p></article>
+  </section>
+  <p class="credit">The elephant in the header is my own photo, taken in South Africa.</p>
+</article>
 
-        <!-- data-embed holds the address of the photography globe website shown here. -->
-        <figure class="embed" id="portfolio-embed" data-embed="https://bdbphotography.site">
-          <div class="embed__frame"></div>
-          <div class="embed__fallback">
-            <p class="embed__title">Photography &amp; film</p>
-            <div class="embed__links">
-              <a class="btn btn--light" href="https://bdbphotography.site" target="_blank" rel="noopener">Visit bdbphotography.site</a>
-              <a class="btn btn--ghost" href="https://www.youtube.com/channel/UCeXcJNQllnNcHZLAJu7wB2g" target="_blank" rel="noopener">Watch on YouTube</a>
-            </div>
-          </div>
-          <figcaption class="embed__cap" hidden>
-            <span>bdbphotography.site</span>
-            <a class="btn btn--light" href="https://bdbphotography.site" target="_blank" rel="noopener" id="embed-open">Visit website in a new tab</a>
-          </figcaption>
-        </figure>
+<article class="page page--navy" id="p-photography" hidden>
+  <section class="wrap photo__h">
+    <h2 class="big">Six years behind a camera taught me what makes someone stop and look.</h2>
+    <a class="go" href="https://bdbphotography.site" target="_blank" rel="noopener">Open my photography site</a>
+  </section>
+  <section class="grid">
+    <img src="assets/photos/leopard.jpg" alt="Leopard lying in long grass" loading="lazy"><img src="assets/photos/paris-wide.jpg" alt="Paris business district at sunset" loading="lazy"><img src="assets/photos/dome.jpg" alt="Painted dome in Barcelona seen from below" loading="lazy"><img src="assets/photos/falls.jpg" alt="Rainbow over Victoria Falls" loading="lazy"><img src="assets/photos/utrecht.jpg" alt="Dom tower in Utrecht" loading="lazy"><img src="assets/photos/rotterdam-wide.jpg" alt="Red sunset over water in Rotterdam" loading="lazy"><img src="assets/photos/barcelona.jpg" alt="Barcelona seafront at sunset" loading="lazy"><img src="assets/photos/rotterdam.jpg" alt="Tower in Rotterdam catching the last light" loading="lazy"><img src="assets/photos/paris.jpg" alt="Eiffel Tower under a clear sky" loading="lazy">
+  </section>
+</article>
 
-      </div>
-    </section>
+<a class="next" id="next" href="#/" hidden><span>Next</span><b></b><img alt=""></a>
+<footer class="foot"><p>Bryce de Bruyn</p><div><a href="privacy.html">Privacy &amp; cookies</a><button type="button" data-consent-open>Cookie settings</button></div></footer>
+</div>
 
-    <!-- PAST PROJECTS -->
-    <section class="section section--white" id="projects" aria-labelledby="projects-title">
-      <div class="wrap">
-        <div class="section__head">
-          <h2 id="projects-title">Past Projects</h2>
-        </div>
-
-        <article class="project">
-          <header class="project__head">
-            <img class="project__logo" src="assets/easya-logo.png" alt="EasyA logo" width="348" height="120">
-            <h3 class="project__title">EasyA: Building a Decentralised Web3 Learning Community</h3>
-          </header>
-
-          <div class="project__grid">
-            <aside class="project__info" aria-labelledby="project-info-title">
-              <h4 id="project-info-title">Project information</h4>
-              <dl>
-                <div><dt>Client</dt><dd>EasyA – Web3 education app (1M+ users)</dd></div>
-                <div><dt>Duration</dt><dd>6 months</dd></div>
-                <div><dt>Year</dt><dd>2025</dd></div>
-                <div><dt>Focus</dt><dd>Community strategy, user research and UX prototyping</dd></div>
-                <div><dt>Context</dt><dd>Advisory project, Creative Business – Hogeschool Utrecht</dd></div>
-              </dl>
-            </aside>
-
-            <div class="project__body">
-              <section class="project__part" aria-labelledby="project-problem">
-                <h4 id="project-problem">Problem to solve</h4>
-                <p>EasyA asked how it could build a scalable, decentralised community that teaches more people about Web3 and is led by community leaders rather than the EasyA team.</p>
-                <p>My research found three root causes holding this back:</p>
-                <ul class="bullets">
-                  <li><strong>No community space:</strong> Users had nowhere to talk to each other – only comment sections on EasyA’s social pages.</li>
-                  <li><strong>No voice:</strong> Users had no say in what was built. 63% of survey respondents felt education platforms don’t listen to their users enough.</li>
-                  <li><strong>No incentives:</strong> Nothing rewarded users for helping others or leading the community. 54% felt platforms lack incentives for community building.</li>
-                </ul>
-              </section>
-
-              <section class="project__part" aria-labelledby="project-role">
-                <h4 id="project-role">My role in the project</h4>
-                <p>I worked independently on my own solution, as part of a student group responding to the same client brief.</p>
-                <ul class="bullets">
-                  <li><strong>Research:</strong> Desk research, stakeholder mapping, personas and customer journey mapping</li>
-                  <li><strong>Survey:</strong> Survey of 66 people interested in Web3</li>
-                  <li><strong>Ideation:</strong> Crazy 8, How-Now-Wow matrix and Osborn’s checklist</li>
-                  <li><strong>Prototyping:</strong> Mock-ups of the community server and a DAO voting website</li>
-                  <li><strong>User testing:</strong> Two rounds of interviews with 3 Web3 experts and 6 users, analysed thematically in Atlas.ti</li>
-                  <li><strong>Strategy:</strong> Final advisory report with a 13-week implementation roadmap</li>
-                </ul>
-              </section>
-
-              <section class="project__part" aria-labelledby="project-solution">
-                <h4 id="project-solution">How the solution solved the problem</h4>
-                <p>I proposed two connected products that give users a place to meet, a voice in decisions and a reason to contribute:</p>
-                <ul class="bullets">
-                  <li><strong>Official EasyA Discord server:</strong> Channels per blockchain, a Founders channel for AMAs, verified expert channels and a safety channel. Members who help others earn roles and tokens.</li>
-                  <li><strong>Decentralised voting &amp; rewards website:</strong> Users spend the tokens and NFTs they already earn in the app to vote on new content and features, or redeem them for exclusive content and 1-on-1 expert sessions. A public voting log and daily voting streaks keep people engaged.</li>
-                </ul>
-                <p>Testing shaped the final design: experts flagged Telegram’s reputation for scams, so I moved the community to Discord, and I added clear messaging that tokens have no monetary value to build trust.</p>
-              </section>
-            </div>
-          </div>
-
-          <figure class="embed embed--project" data-embed="https://debruynbrycedbb.github.io/EasyA-DAO-Re-make/index.html" data-title="EasyA DAO voting website">
-            <div class="embed__frame"></div>
-            <div class="embed__fallback">
-              <p class="embed__title">EasyA DAO voting website</p>
-              <div class="embed__links">
-                <a class="btn btn--light" href="https://debruynbrycedbb.github.io/EasyA-DAO-Re-make/index.html" target="_blank" rel="noopener">Visit website in a new tab</a>
-              </div>
-            </div>
-            <figcaption class="embed__cap" hidden>
-              <span>debruynbrycedbb.github.io/EasyA-DAO-Re-make</span>
-              <a class="btn btn--dark" href="https://debruynbrycedbb.github.io/EasyA-DAO-Re-make/index.html" target="_blank" rel="noopener">Visit website in a new tab</a>
-            </figcaption>
-          </figure>
-        </article>
-      </div>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section class="section section--paper" id="experience" aria-labelledby="experience-title">
-      <div class="wrap">
-        <div class="section__head">
-          <h2 id="experience-title">Work experience</h2>
-        </div>
-        <ol class="entries">
-          <li class="entry">
-            <div class="entry__head">
-              <h3>Freelance Photographer &amp; Videographer</h3>
-              <p class="meta">Ongoing</p>
-            </div>
-            <ul class="entry__body bullets">
-              <li>Promotional video for a boat charter company in Kenya — including aerial drone and underwater footage</li>
-              <li>Collaboration on ISP School promotional video</li>
-              <li>Various creative videos produced for <a href="https://www.youtube.com/channel/UCeXcJNQllnNcHZLAJu7wB2g" target="_blank" rel="noopener">YouTube channel</a></li>
-              <li>Photoshoots for student households</li>
-            </ul>
-          </li>
-          <li class="entry">
-            <div class="entry__head">
-              <h3>Marketing &amp; Communications Intern</h3>
-              <p class="meta">Oikocredit — 6 months</p>
-            </div>
-            <p class="entry__body">Edited, formatted and published quarterly and financial reports. Carried out a wide range of day-to-day marketing and communications tasks.</p>
-          </li>
-          <li class="entry">
-            <div class="entry__head">
-              <h3>Communications Intern in the Financial Department</h3>
-              <p class="meta">ING Bank — 6 months</p>
-            </div>
-            <p class="entry__body">Worked with the financial team to streamline communications within the department, which included reorganising the access to the sharepoint, distrobuting communications changes to employees, and managing communications between departments.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- VOLUNTEER -->
-    <section class="section section--paper section--tight" id="volunteer" aria-labelledby="volunteer-title">
-      <div class="wrap">
-        <div class="section__head">
-          <h2 id="volunteer-title">Volunteer experience</h2>
-        </div>
-        <ul class="vol">
-          <li class="vol__item">
-            <h3>Sustainability Project</h3>
-            <p class="meta">Namibia — 1 month</p>
-            <p>Collected funds, expanded a community library, painted a school, built an activity adventure playground, and taught English and Maths classes.</p>
-          </li>
-          <li class="vol__item">
-            <h3>Elephant Rehabilitation</h3>
-            <p class="meta">Thailand</p>
-            <p>Collaborated with local communities to raise awareness and care for at-risk elephants.</p>
-          </li>
-          <li class="vol__item">
-            <h3>Reforestation Project</h3>
-            <p class="meta">Borneo</p>
-            <p>Contributed to large-scale reforestation efforts on the island of Borneo.</p>
-          </li>
-          <li class="vol__item">
-            <h3>Charcoal Eradication Project</h3>
-            <p class="meta">Tanzania</p>
-            <p>Led fundraising and a deforestation exhibition; sponsored LPG equipment distribution to rural households.</p>
-            <p>Also ran swimming sessions with local special needs children.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- EDUCATION -->
-    <section class="section section--white" id="education" aria-labelledby="education-title">
-      <div class="wrap">
-        <div class="section__head">
-          <h2 id="education-title">Education</h2>
-        </div>
-        <ol class="edu">
-          <li class="edu__item">
-            <p class="edu__years">2026 – 2027</p>
-            <div>
-              <h3>Master's — Digital Marketing and Social Media</h3>
-              <p class="edu__school">LaSalle University, Barcelona, Spain</p>
-            </div>
-            <button class="pin" type="button" data-stop="7">Show on map</button>
-          </li>
-          <li class="edu__item">
-            <p class="edu__years">2019 – 2025</p>
-            <div>
-              <h3>Bachelor's — Creative Business</h3>
-              <p class="edu__school">Hogeschool Utrecht (HU University of Applied Sciences), Netherlands</p>
-              <p>Focus: international marketing, media production and business innovation</p>
-            </div>
-            <button class="pin" type="button" data-stop="5">Show on map</button>
-          </li>
-          <li class="edu__item">
-            <p class="edu__years">2021 – 2022</p>
-            <div>
-              <h3>Additional Studies — Film &amp; Photography</h3>
-              <p class="edu__school">Portsmouth University, England</p>
-            </div>
-            <button class="pin" type="button" data-stop="6">Show on map</button>
-          </li>
-          <li class="edu__item">
-            <p class="edu__years">2017 – 2019</p>
-            <div>
-              <h3>IB Diploma (International Baccalaureate)</h3>
-              <p class="edu__school">International School of Paris, France</p>
-            </div>
-            <button class="pin" type="button" data-stop="4">Show on map</button>
-          </li>
-          <li class="edu__item">
-            <p class="edu__years">2013 – 2017</p>
-            <div>
-              <h3>Secondary — International School of Singapore</h3>
-            </div>
-            <button class="pin" type="button" data-stop="3">Show on map</button>
-          </li>
-          <li class="edu__item">
-            <p class="edu__years">2010 – 2013</p>
-            <div>
-              <h3>Secondary — International School of Tanganyika, Tanzania</h3>
-            </div>
-            <button class="pin" type="button" data-stop="2">Show on map</button>
-          </li>
-          <li class="edu__item">
-            <p class="edu__years">2005 – 2010</p>
-            <div>
-              <h3>Primary — Lincoln International Community School, Ghana</h3>
-            </div>
-            <button class="pin" type="button" data-stop="1">Show on map</button>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- SKILLS & LANGUAGES -->
-    <section class="section section--paper" id="skills" aria-labelledby="skills-title">
-      <div class="wrap">
-        <div class="section__head">
-          <h2 id="skills-title">Skills</h2>
-        </div>
-        <div class="skills">
-          <div class="skills__col">
-            <h3>Professional</h3>
-            <ul class="chips">
-              <li>International marketing &amp; branding</li>
-              <li>Media production (Photo &amp; Film)</li>
-              <li>Content creation &amp; storytelling</li>
-              <li>Market research &amp; consumer insight</li>
-              <li>Digital media &amp; technology literacy</li>
-            </ul>
-          </div>
-          <div class="skills__col">
-            <h3>Personal</h3>
-            <ul class="chips">
-              <li>Adaptable &amp; culturally aware</li>
-              <li>Strong interpersonal skills</li>
-              <li>Creative thinker</li>
-              <li>Multilingual communicator (EN native, FR intermediate)</li>
-              <li>Self-motivated and independent</li>
-            </ul>
-          </div>
-        </div>
-
-        <h3 class="sub" id="languages">Languages</h3>
-        <ul class="langs">
-          <li><span class="langs__name">English</span><span class="langs__lvl">Native / Full professional</span></li>
-          <li><span class="langs__name">French</span><span class="langs__lvl">High school / Intermediate</span></li>
-          <li><span class="langs__name">Spanish</span><span class="langs__lvl">Beginner (actively learning)</span></li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- INTERESTS -->
-    <section class="section section--white section--tight" id="interests" aria-labelledby="interests-title">
-      <div class="wrap">
-        <div class="section__head">
-          <h2 id="interests-title">Personal interests</h2>
-        </div>
-        <ul class="interests">
-          <li><h3>Photography &amp; Film</h3><p>Filming and photographing for 6+ years</p></li>
-          <li><h3>Sports</h3><p>Basketball, Swimming, Cricket, Ultimate Frisbee</p></li>
-          <li><h3>Cryptocurrency &amp; Stock Trading</h3><p>Learning and actively trading since 2017</p></li>
-          <li><h3>Technology</h3><p>Keen interest in telecoms, aeronautics and emerging tech</p></li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="contact" id="contact" aria-labelledby="contact-title">
-      <div class="wrap contact__inner">
-        <h2 id="contact-title">Get in touch</h2>
-        <ul class="contact__list">
-          <li>
-            <span class="contact__k">Email</span>
-            <a href="mailto:debruynbryce2001@gmail.com">debruynbryce2001@gmail.com</a>
-            <button class="copy" type="button" data-copy="debruynbryce2001@gmail.com">Copy</button>
-          </li>
-          <li>
-            <span class="contact__k">LinkedIn</span>
-            <a href="https://www.linkedin.com/in/bryce-de-bruyn" target="_blank" rel="noopener">linkedin.com/in/bryce-de-bruyn</a>
-          </li>
-          <li>
-            <span class="contact__k">Website</span>
-            <a href="https://bdbphotography.site" target="_blank" rel="noopener">bdbphotography.site</a>
-          </li>
-          <li>
-            <span class="contact__k">YouTube</span>
-            <a href="https://www.youtube.com/channel/UCeXcJNQllnNcHZLAJu7wB2g" target="_blank" rel="noopener">youtube.com/channel/UCeXcJNQllnNcHZLAJu7wB2g</a>
-          </li>
-        </ul>
-        <div class="contact__actions">
-          <a class="btn btn--light" href="assets/Bryce_de_Bruyn_CV.pdf?v=4" download="Bryce_de_Bruyn_CV.pdf">Download CV</a>
-          <a class="btn btn--ghost" href="https://www.linkedin.com/in/bryce-de-bruyn" target="_blank" rel="noopener">Connect on LinkedIn</a>
-        </div>
-      </div>
-      <footer class="wrap foot-wrap">
-        <div class="foot">
-          <p>Bryce de Bruyn</p>
-          <div class="foot__links">
-            <a href="privacy.html">Privacy &amp; cookies</a>
-            <button class="foot__btn" type="button" data-consent-open>Cookie settings</button>
-            <a href="#hero">Back to top</a>
-          </div>
-        </div>
-      </footer>
-    </section>
-  </main>
-
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-  <script src="assets/vendor/d3.min.js"></script>
-  <script src="assets/vendor/topojson-client.min.js"></script>
-  <script src="script.js?v=3"></script>
+<script src="assets/vendor/d3.min.js"></script>
+<script src="assets/vendor/topojson-client.min.js"></script>
+<script src="assets/vendor/world-110m.js"></script>
+<script src="assets/vendor/world-50m.js"></script>
+<script src="slider.js?v=21"></script>
+<script src="pages.js?v=21"></script>
 </body>
 </html>
