@@ -10,7 +10,7 @@ Plain HTML, CSS and JavaScript — no build step. View it through any static ser
 - `slider.js` — the reel and the page changes. Slide order, titles, texts and colours are in the list `S` at the top
 - `pages.js` — the journey map (countries and dates in `STOPS`) and the TikTok dot chart
 - `styles.css` — design
-- `consent.js` — cookie banner and Google Analytics 4 (Google tag `GTM-M8CN4MBB`, Consent Mode v2). The tag always loads with cookies off (anonymous, cookieless pings); "Accept" turns analytics cookies on, "Only essential" keeps them off. The choice is kept for 6 months; "Cookie settings" in the footer reopens the banner.
+- `consent.js` — cookie banner and Google Analytics 4 (Google tag `GTM-M8CN4MBB`, Consent Mode v2). The tag always loads with cookies off (anonymous, cookieless pings); "Accept" turns analytics cookies on, "Only essential" keeps them off. The choice is kept for 6 months; "Cookie settings" in the footer reopens the banner. Opening a section sends its own page view (`/experience`, `/journey`, …) from `slider.js`.
 - `privacy.html` — privacy & cookie statement
 - `assets/slides/` — reel pictures (1600 × 1000 px), `assets/photos/`, `assets/sites/` (website screenshots), `assets/logos/`
 - `assets/og-image.jpg` — preview picture when the link is shared
@@ -21,4 +21,4 @@ Not used since the December 2026 redesign: `script.js`, `assets/headshot.jpg`, `
 
 ## Cache busting
 
-`styles.css`, `slider.js`, `pages.js` and `consent.js` are loaded with `?v=21` in `index.html` and `privacy.html`. Raise the number on every release.
+`styles.css`, `slider.js`, `pages.js` and `consent.js` are loaded with `?v=22` in `index.html` and `privacy.html`. Raise the number on every release.

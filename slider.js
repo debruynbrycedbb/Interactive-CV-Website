@@ -147,6 +147,8 @@
     bar.hidden = false; bar.style.setProperty('--paper', getComputedStyle(page(open)).backgroundColor); bar.style.setProperty('--ink', getComputedStyle(page(open)).color);
     down.hidden = false; down.classList.add('ready'); home.inert = true; bar.querySelector('a').focus({ preventScroll:true });
     document.title = (S[i].name || S[i].t) + ' | Bryce de Bruyn';
+    // Google Analytics ignores #/ addresses, so each section is counted as its own page (/experience); consent.js decides about cookies
+    if (window.gtag) gtag('event', 'page_view', { page_location: location.origin + '/' + open, page_title: document.title });
     scrollTo({ top:0, behavior:'instant' }); onScroll(); dispatchEvent(new CustomEvent('page', { detail:open }));
     if (sub && document.getElementById(sub)) scrollTo({ top:document.getElementById(sub).offsetTop + H, behavior:'instant' });
   }
